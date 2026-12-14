@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Elevate & Flow Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="im1.webp" type="Image/webp">
+    <style>
+        body {
+            background-position: 0%;
+            background-color: black;
+        }
+
+        header {
+            background-color: chocolate;
+            height: 75px;
+        }
+
+        header h1 {
+            color: #e0e0e0;
+            font-size: 26px;
+            padding-left: 20px;
+        }
+        
+        header a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        header a:hover {
+            color: #100907;
+        }
+        
+        .service {
+            text-align: center;
+            background: url(img/img100.jpg);
+            height: 400px;
+            color: azure;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .service h1 {
+            color: rgb(13, 200, 13);
+            padding-top: 30px;
+            font-size: 45px;
+        }
+
+        .service p {
+            padding-top: 20px;
+            font-size: 25px;
+        }
+
+        .desc {
+            background-color: rgb(72, 72, 122);
+            color: aliceblue;
+            margin-top: 30px;
+            text-align: center;
+            font-style: oblique;
+            height: 320px;
+        }
+
+        u {
+            color: aqua;
+        }
+
+        .desc h1 {
+            font-size: 30px;
+            padding-top: 20px;
+        }
+
+        .desc p {
+            font-size: 20px;
+        }
+
+        .intro {
+            position: relative;
+            text-align: left;
+            padding: 180px 100px;
+            background-color: #fff;
+            border-bottom: 2px solid #e0e0e0;
+            color: white;
+            margin-top: 30px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .intro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(15, 15, 15, 0.5), rgba(19, 18, 18, 0.5));
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .intro h2 {
+            position: relative;
+            padding-top: 0px;
+            text-align: center;
+            font-size: 36px;
+            color: burlywood;
+            letter-spacing: 1.2px;
+            z-index: 2;
+        }
+
+        .intro p {
+            position: relative;
+            color: white;
+            letter-spacing: 1.2px;
+            font-size: 20px;
+            z-index: 2;
+        }
+
+        .background-slider {
+            position: absolute;
+            background-attachment: fixed;
+            top: 0;
+            left: 100%;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            transition: left 0.5s ease;
+        }
+
+        .background-slider.active {
+            left: 0;
+        }
+
+        .background-slider.previous {
+            left: -100%;
+        }
+
+
+        .water {
+            position: relative;
+            background-color: rgb(69, 133, 133);
+            text-align: left;
+            background-position: center;
+            background-size: cover;
+            margin-top: 55px;
+            height: 600px;
+            color: white;
+            font-size: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            margin: 20px 0;
+            backdrop-filter: blur(5px);
+        }
+
+        .water h1 {
+            font-size: 33px;
+        }
+
+        .water p {
+            color: #100907;
+            font-size: 22px;
+        }
+
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #0056b3;
+            color: white;
+            margin-top: 20px;
+            border-top: 4px solid #004494;
+            font-size: 0.9em;
+        }
+        footer h2 {
+            color: #f0a500;
+            font-size: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Services</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="m&v.html">Mission and Vision</a>
+            <a href="our_client.html">Our Client</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <div class="service">
+         <u><h1>Services</h1></u>
+        <p>At Elevate & Flow Services, we provide comprehensive and customized solutions designed to elevate your spaces <br>
+             and streamline your essential systems. With a strong focus on quality, innovation, and customer satisfaction,<br>
+             we specialize in three core areas: Elevator Installations, Plumbing Solutions, and Electrical Services.
+        </p>
+    </div>
+    <div class="desc">
+        <h1>Why Choose Elevate & Flow Services? 🌟</h1><br>
+        <p>1. You Can Trust: Our team consists of skilled professionals with years of experience. 
+            <br>
+           2. Customer-Centric Approach: We prioritize your satisfaction and work closely to meet your expectations. 
+           <br>
+           3. Advanced Technology: We integrate the latest tools and systems for long-term, efficient solutions. 
+           <br>
+           4. Sustainable Solutions: Our services are designed to be eco-friendly and cost-effective.
+            <br>
+           5. End-to-End Support: From consultation to installation and maintenance, we’re with you every step of the way.</p>
+    </div>
+    <div class="intro">
+        <h2>Elevator Installations 🚀</h2>
+        <p>Seamless vertical mobility is vital for any modern building. Our top-tier elevator installation services are designed for <br>
+<br>
+            <u> Residential Spaces </u> Smooth, stylish, and space-saving home elevators that add convenience and luxury to modern living. <br>
+            <u>Commercial Spaces </u> Efficient, high-capacity systems to ensure smooth operations for offices, malls, and public spaces. <br>
+            <u> Industrial Facilities</u> Heavy-duty elevators designed to handle high loads while maintaining safety and durability. <br>
+            <br><h2>Key Features</h2> <br>
+            <p>
+            Advanced technology with safety and performance standards. <br>
+            Energy-efficient systems for cost savings. <br>
+            Custom designs to match your space’s aesthetics. <br>
+            24/7 support and maintenance options. <br>
+            ✅ Upgrade your building’s accessibility today with our reliable and future-ready elevator solutions.</p>
+        <div class="background-slider active" style="background-image: url('img/img101.jpg');"></div>
+        <div class="background-slider" style="background-image: url('img/img102.jpg');"></div>
+        <div class="background-slider" style="background-image: url('img/img26.jpg');"></div>
+        <div class="background-slider" style="background-image: url('img/img28.jpg');"></div>
+    </div>
+    <div class="water">
+        <h1>Plumbing Solutions 💧</h1> <br>
+        <p>
+            Efficient water flow and drainage systems are critical for the smooth functioning of any 
+            space. Our plumbing experts provide <br>
+            <br>
+            <u> Residential Plumbing</u> Installation, repairs, and maintenance for kitchens, bathrooms, and entire water systems. <br>
+            <u> Commercial Plumbing</u> Robust solutions for offices, hotels, schools, and other public establishments. <br>
+            <u> Industrial Plumbing</u> Customized systems designed for factories, warehouses, and production facilities. <br>
+            <br>
+            <u><h1>What We Offer</h1></u> <br> <br>
+            <p>
+            Leak detection and repair using cutting-edge tools. <br>
+            Complete pipeline installation and replacements. <br>
+            Drainage system design and cleaning. <br>
+            Eco-friendly plumbing solutions to save water and reduce costs. <br>
+            ✅ Experience uninterrupted water flow with our innovative plumbing services.</p>
+    </div>
+    <script>
+        const sliders = document.querySelectorAll('.background-slider');
+        let currentSlider = 0;
+
+        function showNextSlider() {
+            sliders[currentSlider].classList.remove('active');
+            sliders[currentSlider].classList.add('previous');
+            currentSlider = (currentSlider + 1) % sliders.length;
+            sliders[currentSlider].classList.add('active');
+            sliders[currentSlider].classList.remove('previous');
+        }
+
+        setInterval(showNextSlider, 1800);
+
+        function filterProducts() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const products = document.querySelectorAll('.product-card');
+
+            products.forEach(product => {
+                const title = product.querySelector('p').textContent.toLowerCase();
+                product.style.display = title.includes(input) ? 'block' : 'none';
+            });
+        }
+    </script>
+    <footer>
+        <h2> Let’s Connect</h2>
+        <p>Partner With Us Today
+
+            Whether you're looking for expert advice or ready to start your next big project, we're here <br> to help. Get in touch to
+             discover how Elevate & Flow Services can elevate your spaces. <br>
+            <br>
+            Contact Us:
+            <br>
+            📞 Phone: +250-722-897-655 <br>
+            📧 Email: info@elevateflowservices.com <br>
+            🏢 Office Address: 250 Nyarugenge, Kigali, Rwanda</p><br>
+        <p>&copy; 2024 G&zouleve Co. Ltd. All rights reserved.</p>
+    </footer>
+</body>
+</html>
